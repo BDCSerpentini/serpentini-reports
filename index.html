@@ -1007,7 +1007,7 @@ function mcControls(locationFocus){return `<div class="mc-filters"><div class="p
 function mcPeriodChangeCards(periods,names){
  if(periods.length<2)return `<div class="mc-single-note">Select two or more periods to see changes. The trend chart below still works with a single period.</div>`;
  const first=periods[0],last=periods.at(-1),aMonths=mcPeriodMonths(first),bMonths=mcPeriodMonths(last);
- const keys=['dl','engaged','apRate','di','aiPct'];
+ const keys=['dl','engaged','apRate','da','di','aiPct'];
  return `<div class="mc-change-section"><div class="mc-section-head"><div><h2>First-to-last period changes</h2><p>Each dealership is calculated separately — no combined totals.</p></div><span class="mc-period-range">${safe(mcPeriodLabel(first))} → ${safe(mcPeriodLabel(last))}</span></div><div class="mc-change-grid">${names.map(n=>{
   let a=mcGet(n,aMonths),b=mcGet(n,bMonths);return `<article class="mc-change-card" style="--store-color:${mcColor(n)}"><div class="mc-change-name"><i class="mc-key" style="background:${mcColor(n)}"></i><strong>${safe(n)}</strong></div>${keys.map(k=>{
    let x=mcValue(a,k),y=mcValue(b,k),pct=locField(k)[2];let diff=x!=null&&y!=null?y-x:null;
