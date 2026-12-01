@@ -5810,10 +5810,383 @@
           "influenced": 0,
           "topCampaign": null
         }
+      ],
+      "bdcAgents": [
+        {
+          "id": "bdc_001",
+          "name": "Denise",
+          "messages": 673,
+          "customers": 376,
+          "handoffs": 252,
+          "handoffReplyRate": 0.15,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Strongsville",
+          "locations": [
+            {
+              "location": "Strongsville",
+              "messages": 673,
+              "customers": 376,
+              "handoffs": 252
+            }
+          ]
+        },
+        {
+          "id": "bdc_002",
+          "name": "Jerm",
+          "messages": 377,
+          "customers": 220,
+          "handoffs": 277,
+          "handoffReplyRate": 0.06,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Willoughby Hills",
+          "locations": [
+            {
+              "location": "Willoughby Hills",
+              "messages": 377,
+              "customers": 220,
+              "handoffs": 277
+            }
+          ]
+        },
+        {
+          "id": "bdc_003",
+          "name": "JP",
+          "messages": 539,
+          "customers": 348,
+          "handoffs": 288,
+          "handoffReplyRate": 0.13,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Westlake",
+          "locations": [
+            {
+              "location": "Westlake",
+              "messages": 539,
+              "customers": 348,
+              "handoffs": 288
+            }
+          ]
+        },
+        {
+          "id": "bdc_004",
+          "name": "Tina",
+          "messages": 2307,
+          "customers": 1092,
+          "handoffs": 505,
+          "handoffReplyRate": 0.27,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Westlake",
+          "locations": [
+            {
+              "location": "Westlake",
+              "messages": 2307,
+              "customers": 1092,
+              "handoffs": 505
+            }
+          ]
+        },
+        {
+          "id": "bdc_005",
+          "name": "Courtny",
+          "messages": 1057,
+          "customers": 587,
+          "handoffs": 314,
+          "handoffReplyRate": 0.16,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Strongsville",
+          "locations": [
+            {
+              "location": "Strongsville",
+              "messages": 1057,
+              "customers": 587,
+              "handoffs": 314
+            }
+          ]
+        },
+        {
+          "id": "bdc_006",
+          "name": "Seese",
+          "messages": 2386,
+          "customers": 950,
+          "handoffs": 388,
+          "handoffReplyRate": 0.15,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Medina",
+          "locations": [
+            {
+              "location": "Medina",
+              "messages": 2386,
+              "customers": 950,
+              "handoffs": 388
+            }
+          ]
+        },
+        {
+          "id": "bdc_007",
+          "name": "Dylan",
+          "messages": 0,
+          "customers": 0,
+          "handoffs": 75,
+          "handoffReplyRate": 0.0,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": null,
+          "locations": [
+            {
+              "location": "Strongsville",
+              "messages": 0,
+              "customers": 0,
+              "handoffs": 75
+            }
+          ]
+        },
+        {
+          "id": "bdc_008",
+          "name": "Ashley",
+          "messages": 535,
+          "customers": 353,
+          "handoffs": 303,
+          "handoffReplyRate": 0.1,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Tallmadge",
+          "locations": [
+            {
+              "location": "Tallmadge",
+              "messages": 535,
+              "customers": 353,
+              "handoffs": 303
+            }
+          ]
+        },
+        {
+          "id": "bdc_009",
+          "name": "Carolyn",
+          "messages": 845,
+          "customers": 535,
+          "handoffs": 261,
+          "handoffReplyRate": 0.24,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Willoughby Hills",
+          "locations": [
+            {
+              "location": "Willoughby Hills",
+              "messages": 845,
+              "customers": 535,
+              "handoffs": 261
+            }
+          ]
+        },
+        {
+          "id": "bdc_010",
+          "name": "Fry",
+          "messages": 581,
+          "customers": 321,
+          "handoffs": 266,
+          "handoffReplyRate": 0.09,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Willoughby Hills",
+          "locations": [
+            {
+              "location": "Willoughby Hills",
+              "messages": 581,
+              "customers": 321,
+              "handoffs": 266
+            }
+          ]
+        },
+        {
+          "id": "bdc_011",
+          "name": "Samantha",
+          "messages": 700,
+          "customers": 595,
+          "handoffs": 685,
+          "handoffReplyRate": 0.05,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Westlake",
+          "locations": [
+            {
+              "location": "Westlake",
+              "messages": 700,
+              "customers": 595,
+              "handoffs": 685
+            }
+          ]
+        },
+        {
+          "id": "bdc_012",
+          "name": "Tori",
+          "messages": 812,
+          "customers": 418,
+          "handoffs": 298,
+          "handoffReplyRate": 0.22,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Strongsville",
+          "locations": [
+            {
+              "location": "Strongsville",
+              "messages": 812,
+              "customers": 418,
+              "handoffs": 298
+            }
+          ]
+        },
+        {
+          "id": "bdc_013",
+          "name": "Ang",
+          "messages": 656,
+          "customers": 277,
+          "handoffs": 280,
+          "handoffReplyRate": 0.07,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Westlake",
+          "locations": [
+            {
+              "location": "Westlake",
+              "messages": 656,
+              "customers": 277,
+              "handoffs": 280
+            }
+          ]
+        },
+        {
+          "id": "bdc_014",
+          "name": "Quan",
+          "messages": 393,
+          "customers": 257,
+          "handoffs": 154,
+          "handoffReplyRate": 0.1,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Willoughby Hills",
+          "locations": [
+            {
+              "location": "Willoughby Hills",
+              "messages": 393,
+              "customers": 257,
+              "handoffs": 154
+            }
+          ]
+        },
+        {
+          "id": "bdc_015",
+          "name": "Briana",
+          "messages": 6,
+          "customers": 5,
+          "handoffs": 266,
+          "handoffReplyRate": 0.05,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Tallmadge",
+          "locations": [
+            {
+              "location": "Tallmadge",
+              "messages": 6,
+              "customers": 5,
+              "handoffs": 266
+            }
+          ]
+        },
+        {
+          "id": "bdc_017",
+          "name": "Kody",
+          "messages": 918,
+          "customers": 476,
+          "handoffs": 289,
+          "handoffReplyRate": 0.15,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Strongsville",
+          "locations": [
+            {
+              "location": "Strongsville",
+              "messages": 918,
+              "customers": 476,
+              "handoffs": 289
+            }
+          ]
+        },
+        {
+          "id": "bdc_018",
+          "name": "Corey",
+          "messages": 414,
+          "customers": 367,
+          "handoffs": 458,
+          "handoffReplyRate": 0.05,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Strongsville",
+          "locations": [
+            {
+              "location": "Strongsville",
+              "messages": 414,
+              "customers": 367,
+              "handoffs": 458
+            }
+          ]
+        },
+        {
+          "id": "bdc_019",
+          "name": "Noah",
+          "messages": 57,
+          "customers": 34,
+          "handoffs": 65,
+          "handoffReplyRate": 0.03,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Willoughby Hills",
+          "locations": [
+            {
+              "location": "Willoughby Hills",
+              "messages": 57,
+              "customers": 34,
+              "handoffs": 65
+            }
+          ]
+        },
+        {
+          "id": "bdc_020",
+          "name": "Justin",
+          "messages": 218,
+          "customers": 141,
+          "handoffs": 109,
+          "handoffReplyRate": 0.17,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Willoughby Hills",
+          "locations": [
+            {
+              "location": "Willoughby Hills",
+              "messages": 218,
+              "customers": 141,
+              "handoffs": 109
+            }
+          ]
+        },
+        {
+          "id": "bdc_021",
+          "name": "Ray",
+          "messages": 371,
+          "customers": 183,
+          "handoffs": 119,
+          "handoffReplyRate": 0.12,
+          "replyRateEstimated": false,
+          "mostMessagedLocation": "Willoughby Hills",
+          "locations": [
+            {
+              "location": "Willoughby Hills",
+              "messages": 371,
+              "customers": 183,
+              "handoffs": 119
+            }
+          ]
+        }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T14:50:16Z:2026-11:bdcAgents:all",
+      "publishedAt": "2026-12-01T14:50:16Z",
+      "reportMonth": "2026-11",
+      "category": "bdcAgents",
+      "reportLabel": "BDC Agents",
+      "location": null,
+      "dealershipCount": 0,
+      "rowCount": 20,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T14:40:03Z:2026-11:broadcasts:all",
       "publishedAt": "2026-12-01T14:40:03Z",
