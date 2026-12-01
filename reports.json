@@ -5673,10 +5673,58 @@
           "aiAppointments": 7,
           "loopIns": 32
         }
+      ],
+      "volie": [
+        {
+          "location": "Medina",
+          "clicks": 62,
+          "users": 34
+        },
+        {
+          "location": "CDJR",
+          "clicks": 57,
+          "users": 0
+        },
+        {
+          "location": "Strongsville",
+          "clicks": 127,
+          "users": 83
+        },
+        {
+          "location": "Tallmadge",
+          "clicks": 73,
+          "users": 47
+        },
+        {
+          "location": "Westlake",
+          "clicks": 59,
+          "users": 38
+        },
+        {
+          "location": "Willoughby",
+          "clicks": 68,
+          "users": 44
+        },
+        {
+          "location": "Orrville",
+          "clicks": 38,
+          "users": 22
+        }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T14:38:07Z:2026-11:volie:all",
+      "publishedAt": "2026-12-01T14:38:07Z",
+      "reportMonth": "2026-11",
+      "category": "volie",
+      "reportLabel": "Service Appointments",
+      "location": null,
+      "dealershipCount": 7,
+      "rowCount": 7,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T14:31:13Z:2026-11:leadSources:all",
       "publishedAt": "2026-12-01T14:31:13Z",
