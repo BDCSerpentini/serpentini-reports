@@ -5506,10 +5506,188 @@
           "appointments": 212,
           "influenced": 188
         }
+      ],
+      "leadSources": [
+        {
+          "rank": 1,
+          "source": "CARFAX.com - CARFAX Car Listings",
+          "dealers": 6,
+          "leads": 1192,
+          "engaged": 524,
+          "influenced": 98,
+          "userAppointments": 0,
+          "aiAppointments": 41,
+          "loopIns": 276
+        },
+        {
+          "rank": 2,
+          "source": "CarGurus",
+          "dealers": 6,
+          "leads": 835,
+          "engaged": 434,
+          "influenced": 138,
+          "userAppointments": 0,
+          "aiAppointments": 58,
+          "loopIns": 252
+        },
+        {
+          "rank": 3,
+          "source": "Cars.com - Cars.com Leads",
+          "dealers": 6,
+          "leads": 806,
+          "engaged": 298,
+          "influenced": 92,
+          "userAppointments": 0,
+          "aiAppointments": 41,
+          "loopIns": 162
+        },
+        {
+          "rank": 4,
+          "source": "Autotrader.com - Lead",
+          "dealers": 6,
+          "leads": 768,
+          "engaged": 335,
+          "influenced": 93,
+          "userAppointments": 0,
+          "aiAppointments": 37,
+          "loopIns": 210
+        },
+        {
+          "rank": 5,
+          "source": "Incoming call",
+          "dealers": 6,
+          "leads": 536,
+          "engaged": 0,
+          "influenced": 52,
+          "userAppointments": 0,
+          "aiAppointments": 7,
+          "loopIns": 94
+        },
+        {
+          "rank": 6,
+          "source": "Web - 3rd Party - GM 3rd Party",
+          "dealers": 4,
+          "leads": 531,
+          "engaged": 198,
+          "influenced": 19,
+          "userAppointments": 0,
+          "aiAppointments": 2,
+          "loopIns": 36
+        },
+        {
+          "rank": 7,
+          "source": "Chat AI",
+          "dealers": 6,
+          "leads": 264,
+          "engaged": 0,
+          "influenced": 67,
+          "userAppointments": 0,
+          "aiAppointments": 43,
+          "loopIns": 130
+        },
+        {
+          "rank": 8,
+          "source": "Autotrader.com - Market Extension Lead",
+          "dealers": 5,
+          "leads": 241,
+          "engaged": 105,
+          "influenced": 11,
+          "userAppointments": 0,
+          "aiAppointments": 6,
+          "loopIns": 73
+        },
+        {
+          "rank": 9,
+          "source": "Capital One - Dealer Website",
+          "dealers": 6,
+          "leads": 193,
+          "engaged": 96,
+          "influenced": 38,
+          "userAppointments": 0,
+          "aiAppointments": 12,
+          "loopIns": 34
+        },
+        {
+          "rank": 10,
+          "source": "Kelley Blue Book Trade-in Advisor",
+          "dealers": 2,
+          "leads": 166,
+          "engaged": 57,
+          "influenced": 10,
+          "userAppointments": 0,
+          "aiAppointments": 5,
+          "loopIns": 31
+        },
+        {
+          "rank": 11,
+          "source": "Dealercentric.com - CreditPlus Online",
+          "dealers": 4,
+          "leads": 139,
+          "engaged": 82,
+          "influenced": 31,
+          "userAppointments": 0,
+          "aiAppointments": 12,
+          "loopIns": 68
+        },
+        {
+          "rank": 12,
+          "source": "Capital One - Auto Navigator",
+          "dealers": 6,
+          "leads": 129,
+          "engaged": 83,
+          "influenced": 41,
+          "userAppointments": 0,
+          "aiAppointments": 21,
+          "loopIns": 49
+        },
+        {
+          "rank": 13,
+          "source": "Dealercentric.com",
+          "dealers": 2,
+          "leads": 109,
+          "engaged": 60,
+          "influenced": 19,
+          "userAppointments": 0,
+          "aiAppointments": 7,
+          "loopIns": 24
+        },
+        {
+          "rank": 14,
+          "source": "CarGurus - Digital Deal",
+          "dealers": 5,
+          "leads": 94,
+          "engaged": 41,
+          "influenced": 10,
+          "userAppointments": 0,
+          "aiAppointments": 3,
+          "loopIns": 25
+        },
+        {
+          "rank": 15,
+          "source": "Autotrader.com - Text Lead",
+          "dealers": 5,
+          "leads": 91,
+          "engaged": 55,
+          "influenced": 14,
+          "userAppointments": 0,
+          "aiAppointments": 7,
+          "loopIns": 32
+        }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T14:31:13Z:2026-11:leadSources:all",
+      "publishedAt": "2026-12-01T14:31:13Z",
+      "reportMonth": "2026-11",
+      "category": "leadSources",
+      "reportLabel": "Lead Sources",
+      "location": null,
+      "dealershipCount": 0,
+      "rowCount": 15,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T14:26:22Z:2026-11:dashboard:all",
       "publishedAt": "2026-12-01T14:26:22Z",
