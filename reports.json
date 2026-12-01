@@ -5462,10 +5462,65 @@
           "opens": 2143,
           "cta": 118
         }
+      ],
+      "dashboard": [
+        {
+          "location": "Medina",
+          "leads": 546,
+          "engaged": 269,
+          "appointments": 341,
+          "influenced": 243
+        },
+        {
+          "location": "Strongsville",
+          "leads": 1367,
+          "engaged": 677,
+          "appointments": 689,
+          "influenced": 563
+        },
+        {
+          "location": "Tallmadge",
+          "leads": 678,
+          "engaged": 351,
+          "appointments": 476,
+          "influenced": 354
+        },
+        {
+          "location": "Westlake",
+          "leads": 735,
+          "engaged": 381,
+          "appointments": 460,
+          "influenced": 368
+        },
+        {
+          "location": "Willoughby",
+          "leads": 880,
+          "engaged": 444,
+          "appointments": 562,
+          "influenced": 398
+        },
+        {
+          "location": "Orrville",
+          "leads": 669,
+          "engaged": 362,
+          "appointments": 212,
+          "influenced": 188
+        }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T14:26:22Z:2026-11:dashboard:all",
+      "publishedAt": "2026-12-01T14:26:22Z",
+      "reportMonth": "2026-11",
+      "category": "dashboard",
+      "reportLabel": "Matador AI",
+      "location": null,
+      "dealershipCount": 6,
+      "rowCount": 6,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T14:21:48Z:2026-11:email:Willoughby",
       "publishedAt": "2026-12-01T14:21:48Z",
