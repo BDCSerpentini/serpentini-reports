@@ -4901,11 +4901,134 @@
           "sent": 3260,
           "opens": 1358,
           "cta": 67
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Day 1",
+          "sent": 516,
+          "opens": 266,
+          "cta": 22
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Day 2",
+          "sent": 428,
+          "opens": 158,
+          "cta": 0
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Day 3",
+          "sent": 385,
+          "opens": 144,
+          "cta": 0
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Day 5",
+          "sent": 339,
+          "opens": 127,
+          "cta": 0
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Day 7",
+          "sent": 4,
+          "opens": 2,
+          "cta": 0
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Lease Renewal",
+          "sent": 0,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Anniversary",
+          "sent": 433,
+          "opens": 175,
+          "cta": 0
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Credit App",
+          "sent": 1,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Orrville",
+          "campaign": "KBB",
+          "sent": 11,
+          "opens": 6,
+          "cta": 1
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Appointment",
+          "sent": 6,
+          "opens": 5,
+          "cta": 1
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Salesperson",
+          "sent": 62,
+          "opens": 31,
+          "cta": 4
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Still Interested",
+          "sent": 27,
+          "opens": 5,
+          "cta": 0
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Birthday",
+          "sent": 47,
+          "opens": 22,
+          "cta": 0
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Blank",
+          "sent": 0,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Orrville",
+          "campaign": "BDM Thank You",
+          "sent": 0,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Orrville",
+          "campaign": "Location Total",
+          "sent": 2259,
+          "opens": 941,
+          "cta": 30
         }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T14:05:04Z:2026-11:email:Orrville",
+      "publishedAt": "2026-12-01T14:05:04Z",
+      "reportMonth": "2026-11",
+      "category": "email",
+      "reportLabel": "Email metrics",
+      "location": "Orrville",
+      "dealershipCount": 1,
+      "rowCount": 16,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T13:57:55Z:2026-11:email:Medina",
       "publishedAt": "2026-12-01T13:57:55Z",
