@@ -5710,10 +5710,71 @@
           "clicks": 38,
           "users": 22
         }
+      ],
+      "automations": [
+        {
+          "location": "Tallmadge",
+          "messaged": 539,
+          "engaged": 219,
+          "replyRate": 0.41,
+          "influenced": 56,
+          "bestCampaign": "Price Drop (Copy)"
+        },
+        {
+          "location": "Strongsville",
+          "messaged": 643,
+          "engaged": 307,
+          "replyRate": 0.48,
+          "influenced": 52,
+          "bestCampaign": "Missed appointments"
+        },
+        {
+          "location": "Willoughby",
+          "messaged": 702,
+          "engaged": 277,
+          "replyRate": 0.39,
+          "influenced": 43,
+          "bestCampaign": "Price Drop (Copy)"
+        },
+        {
+          "location": "Westlake",
+          "messaged": 526,
+          "engaged": 208,
+          "replyRate": 0.39,
+          "influenced": 38,
+          "bestCampaign": "Price Drop"
+        },
+        {
+          "location": "Medina",
+          "messaged": 464,
+          "engaged": 167,
+          "replyRate": 0.36,
+          "influenced": 18,
+          "bestCampaign": "Price Drop"
+        },
+        {
+          "location": "Orrville",
+          "messaged": 220,
+          "engaged": 82,
+          "replyRate": 0.37,
+          "influenced": 4,
+          "bestCampaign": "Missed appointment"
+        }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T14:39:52Z:2026-11:automations:all",
+      "publishedAt": "2026-12-01T14:39:52Z",
+      "reportMonth": "2026-11",
+      "category": "automations",
+      "reportLabel": "Automations",
+      "location": null,
+      "dealershipCount": 6,
+      "rowCount": 6,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T14:38:07Z:2026-11:volie:all",
       "publishedAt": "2026-12-01T14:38:07Z",
