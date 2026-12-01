@@ -5760,10 +5760,71 @@
           "influenced": 4,
           "bestCampaign": "Missed appointment"
         }
+      ],
+      "broadcasts": [
+        {
+          "location": "Tallmadge",
+          "broadcasts": 6,
+          "messaged": 225,
+          "replyRate": 0.34,
+          "influenced": 30,
+          "topCampaign": "Warm local Leads nov 5-17"
+        },
+        {
+          "location": "Strongsville",
+          "broadcasts": 6,
+          "messaged": 380,
+          "replyRate": 0.24,
+          "influenced": 29,
+          "topCampaign": "Warm Local Leads oct21-nov5"
+        },
+        {
+          "location": "Westlake",
+          "broadcasts": 6,
+          "messaged": 172,
+          "replyRate": 0.32,
+          "influenced": 20,
+          "topCampaign": "Warm Local Leads oct21 - nov5"
+        },
+        {
+          "location": "Willoughby",
+          "broadcasts": 6,
+          "messaged": 224,
+          "replyRate": 0.25,
+          "influenced": 12,
+          "topCampaign": "Warm Local Leads oct21 - nov5"
+        },
+        {
+          "location": "Medina",
+          "broadcasts": 6,
+          "messaged": 134,
+          "replyRate": 0.23,
+          "influenced": 1,
+          "topCampaign": "Warm Local Leads oct21-nov5"
+        },
+        {
+          "location": "Orrville",
+          "broadcasts": null,
+          "messaged": 0,
+          "replyRate": null,
+          "influenced": 0,
+          "topCampaign": null
+        }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T14:40:03Z:2026-11:broadcasts:all",
+      "publishedAt": "2026-12-01T14:40:03Z",
+      "reportMonth": "2026-11",
+      "category": "broadcasts",
+      "reportLabel": "Broadcasts",
+      "location": null,
+      "dealershipCount": 6,
+      "rowCount": 6,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T14:39:52Z:2026-11:automations:all",
       "publishedAt": "2026-12-01T14:39:52Z",
