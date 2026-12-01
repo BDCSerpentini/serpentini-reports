@@ -5349,11 +5349,134 @@
           "sent": 4487,
           "opens": 1988,
           "cta": 142
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Day 1",
+          "sent": 1118,
+          "opens": 534,
+          "cta": 53
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Day 2",
+          "sent": 910,
+          "opens": 346,
+          "cta": 28
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Day 3",
+          "sent": 814,
+          "opens": 305,
+          "cta": 23
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Day 5",
+          "sent": 687,
+          "opens": 263,
+          "cta": 17
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Day 7",
+          "sent": 41,
+          "opens": 19,
+          "cta": 1
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Lease Renewal",
+          "sent": 61,
+          "opens": 27,
+          "cta": 4
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Anniversary",
+          "sent": 715,
+          "opens": 304,
+          "cta": 0
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Credit App",
+          "sent": 34,
+          "opens": 22,
+          "cta": 2
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "KBB",
+          "sent": 37,
+          "opens": 20,
+          "cta": 0
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Appointment",
+          "sent": 0,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Salesperson",
+          "sent": 124,
+          "opens": 74,
+          "cta": 0
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Still Interested",
+          "sent": 1,
+          "opens": 1,
+          "cta": 0
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Birthday",
+          "sent": 574,
+          "opens": 219,
+          "cta": 3
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Blank",
+          "sent": 0,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "BDM Thank You",
+          "sent": 19,
+          "opens": 9,
+          "cta": 0
+        },
+        {
+          "location": "Willoughby",
+          "campaign": "Location Total",
+          "sent": 5135,
+          "opens": 2143,
+          "cta": 118
         }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T14:21:48Z:2026-11:email:Willoughby",
+      "publishedAt": "2026-12-01T14:21:48Z",
+      "reportMonth": "2026-11",
+      "category": "email",
+      "reportLabel": "Email metrics",
+      "location": "Willoughby",
+      "dealershipCount": 1,
+      "rowCount": 16,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T14:20:49Z:2026-11:email:Westlake",
       "publishedAt": "2026-12-01T14:20:49Z",
