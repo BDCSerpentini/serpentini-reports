@@ -5013,11 +5013,134 @@
           "sent": 2259,
           "opens": 941,
           "cta": 30
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Day 1",
+          "sent": 1644,
+          "opens": 626,
+          "cta": 39
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Day 2",
+          "sent": 1388,
+          "opens": 518,
+          "cta": 26
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Day 3",
+          "sent": 1260,
+          "opens": 449,
+          "cta": 18
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Day 5",
+          "sent": 1084,
+          "opens": 324,
+          "cta": 11
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Day 7",
+          "sent": 78,
+          "opens": 27,
+          "cta": 0
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Lease Renewal",
+          "sent": 148,
+          "opens": 80,
+          "cta": 9
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Anniversary",
+          "sent": 1013,
+          "opens": 419,
+          "cta": 5
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Credit App",
+          "sent": 7,
+          "opens": 5,
+          "cta": 5
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "KBB",
+          "sent": 124,
+          "opens": 56,
+          "cta": 2
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Appointment",
+          "sent": 3,
+          "opens": 2,
+          "cta": 0
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Salesperson",
+          "sent": 35,
+          "opens": 21,
+          "cta": 2
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Still Interested",
+          "sent": 2,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Birthday",
+          "sent": 852,
+          "opens": 392,
+          "cta": 0
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Blank",
+          "sent": 0,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "BDM Thank You",
+          "sent": 4,
+          "opens": 1,
+          "cta": 0
+        },
+        {
+          "location": "Strongsville",
+          "campaign": "Location Total",
+          "sent": 7642,
+          "opens": 2920,
+          "cta": 108
         }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T14:06:06Z:2026-11:email:Strongsville",
+      "publishedAt": "2026-12-01T14:06:06Z",
+      "reportMonth": "2026-11",
+      "category": "email",
+      "reportLabel": "Email metrics",
+      "location": "Strongsville",
+      "dealershipCount": 1,
+      "rowCount": 16,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T14:05:04Z:2026-11:email:Orrville",
       "publishedAt": "2026-12-01T14:05:04Z",
