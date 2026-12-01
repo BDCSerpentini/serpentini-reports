@@ -6172,10 +6172,31 @@
             }
           ]
         }
+      ],
+      "serviceClicks": [
+        {
+          "location": "Nissan",
+          "clicks": 35
+        },
+        {
+          "location": "Mitsubishi",
+          "clicks": 20
+        }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T15:12:25Z:2026-11:serviceClicks:all",
+      "publishedAt": "2026-12-01T15:12:25Z",
+      "reportMonth": "2026-11",
+      "category": "serviceClicks",
+      "reportLabel": "Service Rescheduler Clicks",
+      "location": null,
+      "dealershipCount": 2,
+      "rowCount": 2,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T14:50:16Z:2026-11:bdcAgents:all",
       "publishedAt": "2026-12-01T14:50:16Z",
