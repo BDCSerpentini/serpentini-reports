@@ -4675,6 +4675,122 @@
           ]
         }
       ]
+    },
+    "2026-11": {
+      "email": [
+        {
+          "location": "CDJR",
+          "campaign": "Day 1",
+          "sent": 751,
+          "opens": 322,
+          "cta": 66
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Day 2",
+          "sent": 632,
+          "opens": 197,
+          "cta": 18
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Day 3",
+          "sent": 582,
+          "opens": 189,
+          "cta": 21
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Day 5",
+          "sent": 491,
+          "opens": 155,
+          "cta": 17
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Day 7",
+          "sent": 3,
+          "opens": 2,
+          "cta": 0
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Lease Renewal",
+          "sent": 0,
+          "opens": 0,
+          "cta": 4
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Anniversary",
+          "sent": 247,
+          "opens": 113,
+          "cta": 9
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Credit App",
+          "sent": 18,
+          "opens": 14,
+          "cta": 7
+        },
+        {
+          "location": "CDJR",
+          "campaign": "KBB",
+          "sent": 111,
+          "opens": 48,
+          "cta": 0
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Appointment",
+          "sent": 1,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Salesperson",
+          "sent": 1,
+          "opens": 1,
+          "cta": 0
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Still Interested",
+          "sent": 24,
+          "opens": 10,
+          "cta": 0
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Birthday",
+          "sent": 180,
+          "opens": 80,
+          "cta": 6
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Blank",
+          "sent": 3,
+          "opens": 2,
+          "cta": 1
+        },
+        {
+          "location": "CDJR",
+          "campaign": "BDM Thank You",
+          "sent": 9,
+          "opens": 2,
+          "cta": 0
+        },
+        {
+          "location": "CDJR",
+          "campaign": "Location Total",
+          "sent": 3053,
+          "opens": 1135,
+          "cta": 145
+        }
+      ]
     }
   }
 }
