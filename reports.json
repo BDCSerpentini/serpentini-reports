@@ -5237,11 +5237,134 @@
           "sent": 3928,
           "opens": 1408,
           "cta": 99
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Day 1",
+          "sent": 902,
+          "opens": 463,
+          "cta": 45
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Day 2",
+          "sent": 721,
+          "opens": 364,
+          "cta": 45
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Day 3",
+          "sent": 647,
+          "opens": 283,
+          "cta": 49
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Day 5",
+          "sent": 547,
+          "opens": 175,
+          "cta": 15
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Day 7",
+          "sent": 41,
+          "opens": 13,
+          "cta": 2
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Lease Renewal",
+          "sent": 56,
+          "opens": 35,
+          "cta": 0
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Anniversary",
+          "sent": 621,
+          "opens": 232,
+          "cta": 1
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Credit App",
+          "sent": 32,
+          "opens": 19,
+          "cta": 1
+        },
+        {
+          "location": "Westlake",
+          "campaign": "KBB",
+          "sent": 0,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Appointment",
+          "sent": 7,
+          "opens": 4,
+          "cta": 0
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Salesperson",
+          "sent": 250,
+          "opens": 144,
+          "cta": 0
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Still Interested",
+          "sent": 2,
+          "opens": 2,
+          "cta": 0
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Birthday",
+          "sent": 661,
+          "opens": 254,
+          "cta": 2
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Blank",
+          "sent": 0,
+          "opens": 0,
+          "cta": 1
+        },
+        {
+          "location": "Westlake",
+          "campaign": "BDM Thank You",
+          "sent": 0,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Westlake",
+          "campaign": "Location Total",
+          "sent": 4487,
+          "opens": 1988,
+          "cta": 142
         }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T14:20:49Z:2026-11:email:Westlake",
+      "publishedAt": "2026-12-01T14:20:49Z",
+      "reportMonth": "2026-11",
+      "category": "email",
+      "reportLabel": "Email metrics",
+      "location": "Westlake",
+      "dealershipCount": 1,
+      "rowCount": 16,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T14:07:58Z:2026-11:email:Tallmadge",
       "publishedAt": "2026-12-01T14:07:58Z",
