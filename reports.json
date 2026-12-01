@@ -4789,8 +4789,133 @@
           "sent": 3053,
           "opens": 1135,
           "cta": 145
+        },
+        {
+          "location": "Medina",
+          "campaign": "Day 1",
+          "sent": 647,
+          "opens": 283,
+          "cta": 35
+        },
+        {
+          "location": "Medina",
+          "campaign": "Day 2",
+          "sent": 552,
+          "opens": 243,
+          "cta": 14
+        },
+        {
+          "location": "Medina",
+          "campaign": "Day 3",
+          "sent": 497,
+          "opens": 183,
+          "cta": 10
+        },
+        {
+          "location": "Medina",
+          "campaign": "Day 5",
+          "sent": 422,
+          "opens": 147,
+          "cta": 6
+        },
+        {
+          "location": "Medina",
+          "campaign": "Day 7",
+          "sent": 33,
+          "opens": 13,
+          "cta": 0
+        },
+        {
+          "location": "Medina",
+          "campaign": "Lease Renewal",
+          "sent": 20,
+          "opens": 10,
+          "cta": 0
+        },
+        {
+          "location": "Medina",
+          "campaign": "Anniversary",
+          "sent": 439,
+          "opens": 181,
+          "cta": 3
+        },
+        {
+          "location": "Medina",
+          "campaign": "Credit App",
+          "sent": 16,
+          "opens": 10,
+          "cta": 0
+        },
+        {
+          "location": "Medina",
+          "campaign": "KBB",
+          "sent": 77,
+          "opens": 49,
+          "cta": 2
+        },
+        {
+          "location": "Medina",
+          "campaign": "Appointment",
+          "sent": 2,
+          "opens": 2,
+          "cta": 0
+        },
+        {
+          "location": "Medina",
+          "campaign": "Salesperson",
+          "sent": 56,
+          "opens": 43,
+          "cta": 0
+        },
+        {
+          "location": "Medina",
+          "campaign": "Still Interested",
+          "sent": 2,
+          "opens": 1,
+          "cta": 0
+        },
+        {
+          "location": "Medina",
+          "campaign": "Birthday",
+          "sent": 487,
+          "opens": 188,
+          "cta": 0
+        },
+        {
+          "location": "Medina",
+          "campaign": "Blank",
+          "sent": 6,
+          "opens": 4,
+          "cta": 1
+        },
+        {
+          "location": "Medina",
+          "campaign": "BDM Thank You",
+          "sent": 4,
+          "opens": 1,
+          "cta": 0
+        },
+        {
+          "location": "Medina",
+          "campaign": "Location Total",
+          "sent": 3260,
+          "opens": 1358,
+          "cta": 67
         }
       ]
     }
-  }
+  },
+  "publication_history": [
+    {
+      "id": "2026-12-01T13:57:55Z:2026-11:email:Medina",
+      "publishedAt": "2026-12-01T13:57:55Z",
+      "reportMonth": "2026-11",
+      "category": "email",
+      "reportLabel": "Email metrics",
+      "location": "Medina",
+      "dealershipCount": 1,
+      "rowCount": 16,
+      "source": "Streamlit Reporter"
+    }
+  ]
 }
