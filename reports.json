@@ -5125,11 +5125,134 @@
           "sent": 7642,
           "opens": 2920,
           "cta": 108
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Day 1",
+          "sent": 717,
+          "opens": 284,
+          "cta": 50
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Day 2",
+          "sent": 624,
+          "opens": 215,
+          "cta": 28
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Day 3",
+          "sent": 558,
+          "opens": 157,
+          "cta": 16
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Day 5",
+          "sent": 465,
+          "opens": 143,
+          "cta": 10
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Day 7",
+          "sent": 50,
+          "opens": 21,
+          "cta": 2
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Lease Renewal",
+          "sent": 34,
+          "opens": 17,
+          "cta": 0
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Anniversary",
+          "sent": 870,
+          "opens": 321,
+          "cta": 0
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Credit App",
+          "sent": 23,
+          "opens": 12,
+          "cta": 1
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "KBB",
+          "sent": 63,
+          "opens": 26,
+          "cta": 0
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Appointment",
+          "sent": 1,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Salesperson",
+          "sent": 46,
+          "opens": 30,
+          "cta": 0
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Still Interested",
+          "sent": 1,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Birthday",
+          "sent": 473,
+          "opens": 182,
+          "cta": 2
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Blank",
+          "sent": 0,
+          "opens": 0,
+          "cta": 1
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "BDM Thank You",
+          "sent": 3,
+          "opens": 0,
+          "cta": 0
+        },
+        {
+          "location": "Tallmadge",
+          "campaign": "Location Total",
+          "sent": 3928,
+          "opens": 1408,
+          "cta": 99
         }
       ]
     }
   },
   "publication_history": [
+    {
+      "id": "2026-12-01T14:07:58Z:2026-11:email:Tallmadge",
+      "publishedAt": "2026-12-01T14:07:58Z",
+      "reportMonth": "2026-11",
+      "category": "email",
+      "reportLabel": "Email metrics",
+      "location": "Tallmadge",
+      "dealershipCount": 1,
+      "rowCount": 16,
+      "source": "Streamlit Reporter"
+    },
     {
       "id": "2026-12-01T14:06:06Z:2026-11:email:Strongsville",
       "publishedAt": "2026-12-01T14:06:06Z",
